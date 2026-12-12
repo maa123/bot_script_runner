@@ -1,6 +1,6 @@
 module github.com/maa123/bot_script_runner
 
-go 1.25.0
+go 1.26.0
 
 require github.com/labstack/echo v3.3.10+incompatible
 
